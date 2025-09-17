@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "name": "FAQ Rules",
+      "type": "n8n-nodes-base.switch",
+      "parameters": {
+        "rules": [
+          {
+            "value1": "Ты кто?"
+          }
+        ]
+      },
+      "position": [
+        200,
+        300
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Photo Handler",
+      "type": "n8n-nodes-base.httpRequest",
+      "parameters": {
+        "url": "https://api.openai.com/v1/images"
+      },
+      "position": [
+        200,
+        300
+      ]
+    }
+  ]
+}

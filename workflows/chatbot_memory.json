@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Redis Memory",
+      "type": "n8n-nodes-base.redis",
+      "parameters": {
+        "operation": "get"
+      },
+      "position": [
+        200,
+        300
+      ]
+    }
+  ]
+}
